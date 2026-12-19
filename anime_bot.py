@@ -8,8 +8,8 @@ import telebot, sqlite3, json, time, threading, html
 from telebot import types
 
 # ===================== SOZLAMALAR =====================
-TOKEN = "BOT_TOKENNI_SHU_YERGA_YOZING"
-OWNER_ID = 123456789                 # haqiqiy ega (o'zingizning Telegram ID)
+TOKEN = "9126949917:AAEdhXGLNu2mYeOsAnMORJ2Y1hUAspLS87Q"
+OWNER_ID = 8974502192                 # haqiqiy ega (o'zingizning Telegram ID)
 MAIN_CHANNEL = "@Anime_Rasmiy_Uz"    # asosiy kanal
 DB = "anime_bot.db"
 # ======================================================
